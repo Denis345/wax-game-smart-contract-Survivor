@@ -1,0 +1,14 @@
+# Target labels
+ survivor4444_project
+# Source files and their labels
+/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project
+/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project.rule
+/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project-complete.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-install.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-mkdir.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-download.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-update.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-patch.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-configure.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-build.rule
+/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-test.rule

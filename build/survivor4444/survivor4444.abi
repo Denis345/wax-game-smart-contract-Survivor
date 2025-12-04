@@ -1,0 +1,1147 @@
+{
+    "____comment": "This file was generated with eosio-abigen. DO NOT EDIT ",
+    "version": "eosio::abi/1.1",
+    "types": [],
+    "structs": [
+        {
+            "name": "accounts_s2",
+            "base": "",
+            "fields": [
+                {
+                    "name": "account",
+                    "type": "name"
+                },
+                {
+                    "name": "camp_level",
+                    "type": "uint64"
+                },
+                {
+                    "name": "next_attack_time",
+                    "type": "uint64"
+                },
+                {
+                    "name": "quantities",
+                    "type": "asset[]"
+                },
+                {
+                    "name": "num_characters",
+                    "type": "uint64"
+                },
+                {
+                    "name": "defense",
+                    "type": "uint64"
+                },
+                {
+                    "name": "expedition",
+                    "type": "uint64"
+                },
+                {
+                    "name": "sawmill",
+                    "type": "uint64"
+                },
+                {
+                    "name": "garden",
+                    "type": "uint64"
+                },
+                {
+                    "name": "rest",
+                    "type": "uint64"
+                },
+                {
+                    "name": "craft",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "actcapacity_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "action_name",
+                    "type": "name"
+                },
+                {
+                    "name": "level1",
+                    "type": "uint64"
+                },
+                {
+                    "name": "level2",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "actprocess_s11",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "action_name",
+                    "type": "name"
+                },
+                {
+                    "name": "assets_charac",
+                    "type": "uint64[]"
+                },
+                {
+                    "name": "asset_equip",
+                    "type": "uint64"
+                },
+                {
+                    "name": "rewards",
+                    "type": "asset[]"
+                },
+                {
+                    "name": "end_time",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "assets_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "active",
+                    "type": "bool"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "characconf_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "level",
+                    "type": "uint64"
+                },
+                {
+                    "name": "strength",
+                    "type": "uint64"
+                },
+                {
+                    "name": "agility",
+                    "type": "uint64"
+                },
+                {
+                    "name": "intelegense",
+                    "type": "uint64"
+                },
+                {
+                    "name": "maxstamina",
+                    "type": "uint64"
+                },
+                {
+                    "name": "rank",
+                    "type": "string"
+                },
+                {
+                    "name": "working_time",
+                    "type": "uint64"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "characters_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "strength",
+                    "type": "uint64"
+                },
+                {
+                    "name": "agility",
+                    "type": "uint64"
+                },
+                {
+                    "name": "intelegense",
+                    "type": "uint64"
+                },
+                {
+                    "name": "stamina",
+                    "type": "uint64"
+                },
+                {
+                    "name": "State",
+                    "type": "name"
+                },
+                {
+                    "name": "recovery_time",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "claimcraft",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "claimreward",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "action_name",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "componconf_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "craft_price",
+                    "type": "asset[]"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "components_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "configgame_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "config",
+                    "type": "name"
+                },
+                {
+                    "name": "num",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "craft",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "character_assets",
+                    "type": "uint64[]"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "craftprocess_s1",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "time_end",
+                    "type": "uint64"
+                },
+                {
+                    "name": "assets_charac",
+                    "type": "uint64[]"
+                }
+            ]
+        },
+        {
+            "name": "crafttower",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "materials_asset",
+                    "type": "uint64"
+                },
+                {
+                    "name": "tools_asset",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "delacc",
+            "base": "",
+            "fields": [
+                {
+                    "name": "account",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "delactcapconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "action_name",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "delalldata",
+            "base": "",
+            "fields": []
+        },
+        {
+            "name": "delasset",
+            "base": "",
+            "fields": [
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "delcharacconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "int32"
+                }
+            ]
+        },
+        {
+            "name": "delcomponconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "int32"
+                }
+            ]
+        },
+        {
+            "name": "delcomponent",
+            "base": "",
+            "fields": [
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "delconfiggame",
+            "base": "",
+            "fields": [
+                {
+                    "name": "config",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "delearnconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "action_name",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "delequipconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "int32"
+                }
+            ]
+        },
+        {
+            "name": "delequipment",
+            "base": "",
+            "fields": [
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "destroytower",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "earning_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "actionname",
+                    "type": "name"
+                },
+                {
+                    "name": "swax_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "food_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "bm_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "charge_time",
+                    "type": "int64"
+                }
+            ]
+        },
+        {
+            "name": "equipconf_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "action",
+                    "type": "name"
+                },
+                {
+                    "name": "boost",
+                    "type": "float32"
+                },
+                {
+                    "name": "max_durability",
+                    "type": "uint64"
+                },
+                {
+                    "name": "craft_price",
+                    "type": "asset"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "equipments_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "asset_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "durability",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "fixcamp",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "goaction",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "character_assets",
+                    "type": "uint64[]"
+                },
+                {
+                    "name": "equipment_asset",
+                    "type": "uint64"
+                },
+                {
+                    "name": "state",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "gorest",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "character_assets",
+                    "type": "uint64[]"
+                }
+            ]
+        },
+        {
+            "name": "newuser",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                }
+            ]
+        },
+        {
+            "name": "pulloutrest",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "character_assets",
+                    "type": "uint64[]"
+                }
+            ]
+        },
+        {
+            "name": "pushrecord",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "score",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "score_s",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "score",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "setactcapconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "action_name",
+                    "type": "name"
+                },
+                {
+                    "name": "level11",
+                    "type": "uint64"
+                },
+                {
+                    "name": "level22",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "setcharacconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "level",
+                    "type": "uint64"
+                },
+                {
+                    "name": "strength",
+                    "type": "uint64"
+                },
+                {
+                    "name": "agility",
+                    "type": "uint64"
+                },
+                {
+                    "name": "intelegense",
+                    "type": "uint64"
+                },
+                {
+                    "name": "maxstamina",
+                    "type": "uint64"
+                },
+                {
+                    "name": "rank",
+                    "type": "string"
+                },
+                {
+                    "name": "working_time",
+                    "type": "uint64"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "setcomponconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "craft_price",
+                    "type": "asset[]"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "setconfiggame",
+            "base": "",
+            "fields": [
+                {
+                    "name": "config",
+                    "type": "name"
+                },
+                {
+                    "name": "num",
+                    "type": "uint64"
+                }
+            ]
+        },
+        {
+            "name": "setearnconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "actionname",
+                    "type": "name"
+                },
+                {
+                    "name": "swax_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "food_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "bm_rewards_ratio",
+                    "type": "float64"
+                },
+                {
+                    "name": "charge_time",
+                    "type": "int64"
+                }
+            ]
+        },
+        {
+            "name": "setequipconf",
+            "base": "",
+            "fields": [
+                {
+                    "name": "template_id",
+                    "type": "uint64"
+                },
+                {
+                    "name": "template_name",
+                    "type": "string"
+                },
+                {
+                    "name": "chema_name",
+                    "type": "name"
+                },
+                {
+                    "name": "action",
+                    "type": "name"
+                },
+                {
+                    "name": "boost",
+                    "type": "float32"
+                },
+                {
+                    "name": "max_durability",
+                    "type": "uint64"
+                },
+                {
+                    "name": "craft_price",
+                    "type": "asset"
+                },
+                {
+                    "name": "img",
+                    "type": "string"
+                }
+            ]
+        },
+        {
+            "name": "transfforus",
+            "base": "",
+            "fields": [
+                {
+                    "name": "userNames",
+                    "type": "name[]"
+                },
+                {
+                    "name": "numPacks",
+                    "type": "uint64[]"
+                },
+                {
+                    "name": "assetPacks",
+                    "type": "uint64[]"
+                }
+            ]
+        },
+        {
+            "name": "unstake",
+            "base": "",
+            "fields": [
+                {
+                    "name": "asset_owner",
+                    "type": "name"
+                },
+                {
+                    "name": "asset_ids",
+                    "type": "uint64[]"
+                }
+            ]
+        },
+        {
+            "name": "withdraw",
+            "base": "",
+            "fields": [
+                {
+                    "name": "owner",
+                    "type": "name"
+                },
+                {
+                    "name": "tokens_to_withdraw",
+                    "type": "asset[]"
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "name": "claimcraft",
+            "type": "claimcraft",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "claimreward",
+            "type": "claimreward",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "craft",
+            "type": "craft",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "crafttower",
+            "type": "crafttower",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delacc",
+            "type": "delacc",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delactcapconf",
+            "type": "delactcapconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delalldata",
+            "type": "delalldata",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delasset",
+            "type": "delasset",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delcharacconf",
+            "type": "delcharacconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delcomponconf",
+            "type": "delcomponconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delcomponent",
+            "type": "delcomponent",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delconfiggame",
+            "type": "delconfiggame",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delearnconf",
+            "type": "delearnconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delequipconf",
+            "type": "delequipconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "delequipment",
+            "type": "delequipment",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "destroytower",
+            "type": "destroytower",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "fixcamp",
+            "type": "fixcamp",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "goaction",
+            "type": "goaction",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "gorest",
+            "type": "gorest",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "newuser",
+            "type": "newuser",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "pulloutrest",
+            "type": "pulloutrest",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "pushrecord",
+            "type": "pushrecord",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setactcapconf",
+            "type": "setactcapconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setcharacconf",
+            "type": "setcharacconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setcomponconf",
+            "type": "setcomponconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setconfiggame",
+            "type": "setconfiggame",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setearnconf",
+            "type": "setearnconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "setequipconf",
+            "type": "setequipconf",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "transfforus",
+            "type": "transfforus",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "unstake",
+            "type": "unstake",
+            "ricardian_contract": ""
+        },
+        {
+            "name": "withdraw",
+            "type": "withdraw",
+            "ricardian_contract": ""
+        }
+    ],
+    "tables": [
+        {
+            "name": "accounts2",
+            "type": "accounts_s2",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "actcapacity",
+            "type": "actcapacity_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "actprocess11",
+            "type": "actprocess_s11",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "assets",
+            "type": "assets_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "characconf",
+            "type": "characconf_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "characters",
+            "type": "characters_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "componconf",
+            "type": "componconf_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "components",
+            "type": "components_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "configgame",
+            "type": "configgame_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "craftproces1",
+            "type": "craftprocess_s1",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "earning",
+            "type": "earning_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "equipconf",
+            "type": "equipconf_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "equipments",
+            "type": "equipments_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        },
+        {
+            "name": "scores",
+            "type": "score_s",
+            "index_type": "i64",
+            "key_names": [],
+            "key_types": []
+        }
+    ],
+    "ricardian_clauses": [],
+    "variants": []
+}

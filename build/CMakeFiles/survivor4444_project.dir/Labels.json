@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/CMakeFiles/survivor4444_project-complete.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-install.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-mkdir.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-download.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-update.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-patch.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-configure.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-build.rule"
+		},
+		{
+			"file" : "/wax/mycontract/survivor4444/build/survivor4444_project-prefix/src/survivor4444_project-stamp/survivor4444_project-test.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"survivor4444_project"
+		],
+		"name" : "survivor4444_project"
+	}
+}

@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/wax/mycontract/survivor4444/src/../include/atomicassets.hpp
+eosio/eosio.hpp
+-
+
+/wax/mycontract/survivor4444/src/../include/survivor4444.hpp
+eosio/eosio.hpp
+-
+eosio/asset.hpp
+-
+atomicassets.hpp
+-
+
+/wax/mycontract/survivor4444/src/survivor4444.cpp
+survivor4444.hpp
+-
+eosio/system.hpp
+-
+string
+-
+bitset
+-
+
